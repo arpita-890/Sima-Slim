@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SemaSlim — Affordable GLP-1 Weight Loss Medicines India</title>
+<meta name="description" content="India's trusted GLP-1 weight loss platform. Order Semasize, Noveltreat, Semaglyn, Obesema and all Indian generic semaglutide medicines. Up to 80% cheaper than Ozempic/Wegovy.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --rose:#E11D48;--rose-dark:#9F1239;--rose-mid:#F43F5E;--rose-light:#FFF1F2;--rose-xlight:#FFF5F6;
+  --orange:#EA580C;--orange-light:#FFF7ED;
+  --purple:#7C3AED;--purple-light:#F5F3FF;
+  --emerald:#059669;--emerald-light:#ECFDF5;--emerald-dark:#047857;
+  --white:#fff;--gray-50:#F9FAFB;--gray-100:#F3F4F6;--gray-200:#E5E7EB;
+  --gray-400:#9CA3AF;--gray-500:#6B7280;--gray-600:#4B5563;--gray-700:#374151;--gray-800:#1F2937;--gray-900:#111827;
+  --radius:8px;--radius-md:14px;--radius-lg:20px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--gray-800);background:var(--white);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.container{max-width:1160px;margin:0 auto;padding:0 1.5rem}
+
+/* NAV */
+.nav{background:rgba(255,255,255,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--gray-200);height:64px;position:sticky;top:0;z-index:500}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:100%}
+.logo{font-size:22px;font-weight:900;color:var(--rose);letter-spacing:-1px;display:flex;align-items:center;gap:6px}
+.logo span{color:var(--orange)}
+.logo-tag{font-size:10px;font-weight:700;background:var(--rose-light);color:var(--rose);padding:2px 7px;border-radius:4px;margin-left:4px;letter-spacing:.04em;text-transform:uppercase;align-self:flex-end;margin-bottom:3px}
+.nav-links{display:flex;gap:26px;list-style:none}
+.nav-links a{font-size:14px;font-weight:500;color:var(--gray-600);transition:color .15s}
+.nav-links a:hover{color:var(--rose)}
+.nav-right{display:flex;align-items:center;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:6px;border-radius:var(--radius);font-weight:600;cursor:pointer;transition:all .15s;border:none;padding:9px 20px;font-size:14px}
+.btn-ghost{background:transparent;color:var(--gray-700);border:1.5px solid var(--gray-200)}
+.btn-ghost:hover{border-color:var(--rose);color:var(--rose)}
+.btn-primary{background:var(--rose);color:#fff}
+.btn-primary:hover{background:var(--rose-dark);transform:translateY(-1px)}
+.btn-lg{padding:14px 30px;font-size:15px;border-radius:10px}
+.btn-outline-white{background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5)}
+.btn-outline-white:hover{background:rgba(255,255,255,.1)}
+
+/* ANNOUNCE */
+.announce{background:linear-gradient(90deg,var(--rose),var(--orange));color:#fff;text-align:center;padding:9px;font-size:13px;font-weight:500}
+.announce strong{font-weight:700}
+
+/* HERO */
+.hero{background:linear-gradient(140deg,#4c0519 0%,#881337 30%,#E11D48 65%,#EA580C 100%);min-height:560px;display:flex;align-items:center;padding:80px 0 60px;position:relative;overflow:hidden}
+.hero::after{content:'';position:absolute;bottom:0;left:0;right:0;height:60px;background:linear-gradient(transparent,rgba(0,0,0,.08))}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center;position:relative;z-index:1}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);color:#FFE4E8;font-size:12px;font-weight:700;padding:6px 14px;border-radius:20px;margin-bottom:18px;letter-spacing:.06em;text-transform:uppercase}
+.hero h1{font-size:46px;font-weight:900;line-height:1.08;color:#fff;margin-bottom:16px;letter-spacing:-1px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#FED7AA,#FCA5A5);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero-sub{font-size:16px;color:rgba(255,255,255,.85);margin-bottom:26px;max-width:460px;line-height:1.7}
+.savings-banner{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:10px;padding:14px 18px;margin-bottom:24px;max-width:480px}
+.savings-banner .sb-title{font-size:12px;font-weight:700;color:#FED7AA;text-transform:uppercase;letter-spacing:.06em;margin-bottom:8px}
+.savings-row{display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#fff}
+.savings-row span:last-child{font-weight:700;color:#86EFAC}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.hero-stats{display:flex;gap:24px;flex-wrap:wrap}
+.hs-num{font-size:22px;font-weight:800;color:#fff;line-height:1}
+.hs-lbl{font-size:11px;color:rgba(255,255,255,.65);margin-top:2px}
+.hs-div{width:1px;background:rgba(255,255,255,.2)}
+
+/* Hero right */
+.price-compare-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:var(--radius-md);padding:20px;backdrop-filter:blur(8px)}
+.pc-title{font-size:13px;font-weight:700;color:#FED7AA;text-transform:uppercase;letter-spacing:.06em;margin-bottom:14px}
+.pc-row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.pc-row:last-child{border-bottom:none}
+.pc-brand{flex:1}
+.pc-name{font-size:13px;font-weight:700;color:#fff}
+.pc-company{font-size:11px;color:rgba(255,255,255,.6)}
+.pc-price{font-size:16px;font-weight:800;color:#86EFAC}
+.pc-save{font-size:10px;font-weight:700;background:rgba(134,239,172,.15);color:#86EFAC;border:1px solid rgba(134,239,172,.25);padding:2px 7px;border-radius:4px;white-space:nowrap}
+.pc-price-branded{font-size:13px;color:rgba(255,255,255,.4);text-decoration:line-through;margin-left:4px}
+.vs-divider{text-align:center;font-size:11px;color:rgba(255,255,255,.4);padding:6px 0;font-weight:700}
+
+/* SECTION */
+.section{padding:68px 0}
+.sec-bg{background:var(--gray-50)}
+.sec-bg2{background:var(--rose-xlight)}
+.sec-label{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--rose);margin-bottom:8px}
+.sec-title{font-size:30px;font-weight:800;color:var(--gray-900);margin-bottom:12px;letter-spacing:-.3px}
+.sec-sub{font-size:15px;color:var(--gray-600);max-width:560px;line-height:1.75}
+.sec-hdr{margin-bottom:36px}
+.sec-hdr.center{text-align:center}
+.sec-hdr.center .sec-sub{margin:0 auto}
+.see-all{display:inline-flex;align-items:center;gap:6px;color:var(--rose);font-size:14px;font-weight:600;margin-top:24px;transition:gap .15s}
+.see-all:hover{gap:10px}
+
+/* MEDICINE GRID */
+.med-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.med-card{background:#fff;border:1.5px solid var(--gray-200);border-radius:var(--radius-md);overflow:hidden;cursor:pointer;transition:all .2s}
+.med-card:hover{border-color:var(--rose);box-shadow:0 4px 24px rgba(225,29,72,.1);transform:translateY(-3px)}
+.med-img{height:110px;display:flex;align-items:center;justify-content:center;font-size:38px;background:var(--rose-xlight);position:relative}
+.med-mfr-tag{position:absolute;top:8px;left:8px;font-size:10px;font-weight:700;background:#fff;color:var(--gray-600);padding:2px 7px;border-radius:4px}
+.indian-tag{position:absolute;top:8px;right:8px;font-size:10px;font-weight:700;background:#DCFCE7;color:#166534;padding:2px 7px;border-radius:4px}
+.med-body{padding:13px}
+.med-body h4{font-size:13px;font-weight:700;color:var(--gray-900);margin-bottom:2px}
+.med-generic{font-size:11px;color:var(--gray-500);margin-bottom:6px}
+.med-format{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;padding:3px 7px;border-radius:4px;margin-bottom:8px}
+.fmt-pen{background:#EDE9FE;color:#6D28D9}
+.fmt-vial{background:#FEF3C7;color:#92400E}
+.fmt-oral{background:#DBEAFE;color:#1E40AF}
+.price-main{font-size:20px;font-weight:900;color:var(--rose)}
+.price-wk{font-size:11px;color:var(--gray-500);margin-bottom:2px}
+.price-compare{font-size:11px;color:var(--gray-400);margin-bottom:8px}
+.price-compare strong{color:var(--emerald);font-weight:700}
+.rx-tag{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:700;color:#9D174D;background:#FCE7F3;padding:2px 6px;border-radius:4px;margin-bottom:8px}
+.add-btn{width:100%;background:var(--rose);color:#fff;border:none;border-radius:8px;padding:8px;font-size:13px;font-weight:600;cursor:pointer;transition:background .15s}
+.add-btn:hover{background:var(--rose-dark)}
+.filter-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.ftab{padding:7px 16px;border-radius:20px;border:1.5px solid var(--gray-200);font-size:13px;font-weight:600;cursor:pointer;color:var(--gray-600);background:#fff;transition:all .15s}
+.ftab.on{border-color:var(--rose);color:var(--rose);background:var(--rose-light)}
+.ftab:hover{border-color:var(--rose);color:var(--rose)}
+
+/* SAVINGS SECTION */
+.savings-section{background:linear-gradient(135deg,#0f172a 0%,#1e293b 100%);color:#fff;padding:68px 0}
+.savings-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:36px}
+.sav-card{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-md);padding:24px;text-align:center}
+.sav-num{font-size:38px;font-weight:900;background:linear-gradient(135deg,#FCA5A5,#FED7AA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1;margin-bottom:6px}
+.sav-lbl{font-size:13px;color:rgba(255,255,255,.65)}
+.sav-sub{font-size:11px;color:rgba(255,255,255,.4);margin-top:4px}
+.price-table{width:100%;border-collapse:collapse;margin-top:28px}
+.price-table th{font-size:11px;font-weight:700;color:rgba(255,255,255,.5);text-align:left;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1);text-transform:uppercase;letter-spacing:.05em}
+.price-table td{font-size:13px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);color:#fff}
+.price-table td:not(:first-child){text-align:center}
+.td-green{color:#86EFAC;font-weight:700}
+.td-red{color:#FCA5A5;text-decoration:line-through;color:rgba(255,255,255,.35)}
+.td-indian{background:rgba(134,239,172,.08);color:#86EFAC;font-size:10px;font-weight:700;padding:2px 6px;border-radius:4px}
+
+/* UPLOAD */
+.upload-wrap{background:linear-gradient(135deg,var(--rose) 0%,var(--orange) 100%);color:#fff;padding:68px 0}
+.upload-inner{display:grid;grid-template-columns:1fr 1fr;gap:52px;align-items:center}
+.upload-steps{display:flex;flex-direction:column;gap:16px;margin-top:24px}
+.us{display:flex;gap:14px;align-items:flex-start}
+.us-num{width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);color:#fff;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.us-c h4{font-size:14px;font-weight:700;color:#fff;margin-bottom:2px}
+.us-c p{font-size:12px;color:rgba(255,255,255,.75);line-height:1.6}
+.upload-box{background:rgba(255,255,255,.1);border:2px dashed rgba(255,255,255,.3);border-radius:var(--radius-lg);padding:40px 28px;text-align:center;backdrop-filter:blur(8px)}
+.upload-box .ui{font-size:44px;margin-bottom:12px}
+.upload-box h3{font-size:18px;font-weight:700;margin-bottom:8px}
+.upload-box p{font-size:13px;color:rgba(255,255,255,.8);margin-bottom:20px;line-height:1.6}
+.upload-cta{background:#fff;color:var(--rose);padding:12px 28px;border-radius:var(--radius);font-size:14px;font-weight:700;cursor:pointer;border:none}
+.upload-cta:hover{background:var(--rose-light);transform:translateY(-1px)}
+.upload-subs{display:flex;gap:8px;justify-content:center;margin-top:10px}
+.upload-sub-btn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:11px;font-weight:600;padding:5px 12px;border-radius:6px;cursor:pointer}
+.or-sep{font-size:11px;color:rgba(255,255,255,.6);margin:10px 0}
+
+/* DOCTORS */
+.doc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.doc-card{background:#fff;border:1.5px solid var(--gray-200);border-radius:var(--radius-md);padding:24px 18px;cursor:pointer;transition:all .2s;text-align:center}
+.doc-card:hover{border-color:var(--rose);box-shadow:0 4px 24px rgba(225,29,72,.1);transform:translateY(-3px)}
+.doc-av{width:68px;height:68px;border-radius:50%;margin:0 auto 12px;display:flex;align-items:center;justify-content:center;font-size:26px;background:var(--rose-light);position:relative}
+.doc-dot{position:absolute;bottom:2px;right:2px;width:13px;height:13px;background:#22C55E;border-radius:50%;border:2px solid #fff}
+.doc-name{font-size:15px;font-weight:700;color:var(--gray-900);margin-bottom:3px}
+.doc-spec{font-size:12px;color:var(--rose);font-weight:600;margin-bottom:2px}
+.doc-exp{font-size:11px;color:var(--gray-500);margin-bottom:8px}
+.doc-badge{display:inline-flex;align-items:center;gap:4px;font-size:10px;font-weight:700;color:var(--rose-dark);background:var(--rose-light);padding:3px 8px;border-radius:6px;margin-bottom:8px}
+.doc-rating{display:flex;align-items:center;justify-content:center;gap:5px;margin-bottom:8px}
+.stars{color:#F59E0B;font-size:12px}
+.doc-avail{display:inline-flex;align-items:center;gap:4px;font-size:11px;font-weight:600;color:var(--emerald);background:var(--emerald-light);padding:3px 10px;border-radius:20px;margin-bottom:8px}
+.doc-fee{font-size:15px;font-weight:700;color:var(--rose);margin-bottom:12px}
+.doc-btn{width:100%;background:var(--rose);color:#fff;border:none;border-radius:8px;padding:10px;font-size:13px;font-weight:600;cursor:pointer}
+.doc-btn:hover{background:var(--rose-dark)}
+
+/* WHY */
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.why-card{border-radius:var(--radius-md);padding:26px 20px;transition:transform .2s}
+.why-card:hover{transform:translateY(-3px)}
+.why-card.a{background:var(--rose-xlight)}
+.why-card.b{background:var(--emerald-light)}
+.why-card.c{background:var(--orange-light)}
+.why-ico{width:48px;height:48px;border-radius:12px;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:14px;box-shadow:0 2px 8px rgba(0,0,0,.06)}
+.why-card h3{font-size:15px;font-weight:700;color:var(--gray-900);margin-bottom:6px}
+.why-card p{font-size:13px;color:var(--gray-600);line-height:1.7}
+
+/* RESULTS */
+.results-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:32px}
+.res-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:var(--radius-md);padding:22px 16px;text-align:center}
+.res-num{font-size:32px;font-weight:900;background:linear-gradient(135deg,#FCA5A5,#FED7AA);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1.1;margin-bottom:4px}
+.res-lbl{font-size:12px;color:rgba(255,255,255,.65)}
+.res-src{font-size:10px;color:rgba(255,255,255,.35);margin-top:4px}
+
+/* TESTIMONIALS */
+.test-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.test-card{background:#fff;border:1.5px solid var(--gray-200);border-radius:var(--radius-md);padding:22px}
+.test-stars{color:#F59E0B;font-size:13px;margin-bottom:10px;letter-spacing:2px}
+.test-quote{font-size:13px;color:var(--gray-600);line-height:1.75;margin-bottom:14px}
+.test-author{display:flex;align-items:center;gap:10px}
+.test-av{width:36px;height:36px;border-radius:50%;background:var(--rose-light);display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;color:var(--rose);flex-shrink:0}
+.test-name{font-size:13px;font-weight:700;color:var(--gray-800)}
+.test-meta{font-size:11px;color:var(--gray-500)}
+.test-result{font-size:11px;font-weight:700;color:var(--rose);background:var(--rose-light);padding:2px 7px;border-radius:4px;margin-top:3px;display:inline-block}
+
+/* BLOGS */
+.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.blog-card{background:#fff;border:1.5px solid var(--gray-200);border-radius:var(--radius-md);overflow:hidden;cursor:pointer;transition:all .2s}
+.blog-card:hover{transform:translateY(-3px);box-shadow:0 4px 20px rgba(0,0,0,.08)}
+.blog-thumb{height:120px;display:flex;align-items:center;justify-content:center;font-size:44px;background:var(--rose-xlight)}
+.blog-body{padding:14px}
+.blog-cat{font-size:10px;font-weight:700;color:var(--rose);text-transform:uppercase;letter-spacing:.06em;margin-bottom:6px}
+.blog-body h3{font-size:13px;font-weight:700;color:var(--gray-900);margin-bottom:6px;line-height:1.4}
+.blog-body p{font-size:12px;color:var(--gray-600);margin-bottom:8px;line-height:1.6}
+.blog-meta{font-size:11px;color:var(--gray-400);display:flex;justify-content:space-between}
+.blog-more{color:var(--rose);font-weight:600}
+
+/* NEWSLETTER */
+.newsletter{background:var(--rose-xlight);padding:56px 0;text-align:center;border-top:1px solid var(--gray-200)}
+.nl-inner{max-width:500px;margin:0 auto}
+.newsletter h2{font-size:26px;font-weight:800;color:var(--gray-900);margin-bottom:8px}
+.newsletter p{font-size:14px;color:var(--gray-600);margin-bottom:22px}
+.nl-form{display:flex;border-radius:10px;overflow:hidden;box-shadow:0 4px 20px rgba(225,29,72,.15);max-width:420px;margin:0 auto}
+.nl-form input{flex:1;border:none;outline:none;padding:13px 16px;font-size:14px}
+.nl-form button{background:var(--rose);color:#fff;border:none;padding:13px 20px;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}
+
+/* FOOTER */
+.footer{background:#0f0406;color:#fff;padding:52px 0 24px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand h3{font-size:20px;font-weight:900;margin-bottom:10px;color:#fff}
+.footer-brand h3 span{color:#FCA5A5}
+.footer-brand p{font-size:13px;color:#6B7280;line-height:1.75;max-width:230px;margin-bottom:16px}
+.trust-pills{display:flex;gap:6px;flex-wrap:wrap}
+.trust-pill{background:#1a0509;border:1px solid #2d0a12;color:#6B7280;font-size:11px;padding:4px 10px;border-radius:20px}
+.footer-col h4{font-size:11px;font-weight:700;color:#6B7280;margin-bottom:12px;text-transform:uppercase;letter-spacing:.08em}
+.footer-col ul{list-style:none;display:flex;flex-direction:column;gap:8px}
+.footer-col ul li a{font-size:13px;color:#4B5563;transition:color .15s}
+.footer-col ul li a:hover{color:#fff}
+.footer-bottom{border-top:1px solid #1a0509;padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+.footer-legal{font-size:12px;color:#374151}
+.pay-row{display:flex;gap:6px}
+.pay-tag{background:#1a0509;border:1px solid #2d0a12;color:#4B5563;font-size:12px;font-weight:600;padding:3px 10px;border-radius:6px}
+
+/* CHATBOT */
+.chat-fab{position:fixed;bottom:24px;right:24px;width:54px;height:54px;background:linear-gradient(135deg,var(--rose),var(--orange));border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;cursor:pointer;box-shadow:0 4px 24px rgba(225,29,72,.4);z-index:999;border:none;transition:transform .2s}
+.chat-fab:hover{transform:scale(1.08)}
+.chat-win{position:fixed;bottom:90px;right:24px;width:320px;background:#fff;border-radius:var(--radius-lg);box-shadow:0 12px 48px rgba(0,0,0,.16);z-index:998;display:none;flex-direction:column;overflow:hidden;max-height:440px;border:1px solid var(--gray-200)}
+.chat-win.open{display:flex}
+.chat-hdr{background:linear-gradient(135deg,var(--rose),var(--orange));color:#fff;padding:14px 16px;display:flex;align-items:center;justify-content:space-between}
+.chat-hdr-info{display:flex;align-items:center;gap:10px}
+.chat-hdr-av{width:34px;height:34px;background:rgba(255,255,255,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:15px}
+.chat-hdr h4{font-size:13px;font-weight:700}
+.chat-hdr p{font-size:10px;opacity:.8}
+.chat-x{background:rgba(255,255,255,.15);border:none;color:#fff;width:26px;height:26px;border-radius:50%;cursor:pointer;font-size:12px;display:flex;align-items:center;justify-content:center}
+.chat-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:8px;min-height:200px;background:var(--gray-50)}
+.cmsg{max-width:88%;font-size:12px;padding:8px 12px;border-radius:12px;line-height:1.5}
+.cmsg.bot{background:#fff;color:var(--gray-800);align-self:flex-start;border-radius:4px 12px 12px 12px;border:1px solid var(--gray-200)}
+.cmsg.user{background:var(--rose);color:#fff;align-self:flex-end;border-radius:12px 4px 12px 12px}
+.chat-disc{font-size:10px;color:var(--gray-400);text-align:center;padding:5px 10px;border-top:1px solid var(--gray-100)}
+.chat-inp{display:flex;border-top:1px solid var(--gray-200)}
+.chat-inp input{flex:1;border:none;outline:none;padding:10px 12px;font-size:12px}
+.chat-inp button{background:var(--rose);color:#fff;border:none;padding:10px 14px;cursor:pointer;font-size:12px;font-weight:700}
+
+@media(max-width:900px){
+  .hero-inner,.upload-inner{grid-template-columns:1fr}
+  .med-grid,.savings-grid,.results-grid,.doc-grid,.why-grid,.test-grid,.blog-grid{grid-template-columns:1fr 1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .nav-links{display:none}
+  .hero h1{font-size:32px}
+}
+@media(max-width:560px){
+  .med-grid,.savings-grid,.results-grid,.doc-grid,.why-grid,.test-grid,.blog-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<div class="announce">⚡ Semaglutide patent expired March 2026 — Indian generics now <strong>up to 90% cheaper</strong> than Ozempic/Wegovy!</div>
+
+<nav class="nav">
+  <div class="container">
+    <div class="nav-inner">
+      <a href="#" class="logo">⚖️ Sema<span>Slim</span><span class="logo-tag">Weight Loss</span></a>
+      <ul class="nav-links">
+        <li><a href="#medicines">Medicines</a></li>
+        <li><a href="#savings">Price Compare</a></li>
+        <li><a href="#consult">Consult</a></li>
+        <li><a href="#upload">Upload Rx</a></li>
+        <li><a href="#learn">Learn</a></li>
+      </ul>
+      <div class="nav-right">
+        <button class="btn btn-ghost">Log in</button>
+        <button class="btn btn-primary">Start losing weight</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-badge">⚖️ GLP-1 Weight Loss Specialist · India</div>
+        <h1>Lose weight with GLP-1 — <em>at Indian prices</em></h1>
+        <p class="hero-sub">Order Semasize, Noveltreat, Semaglyn and all Indian generic semaglutide weight loss medicines. Up to 90% cheaper than Wegovy — same molecule, DCGI approved.</p>
+        <div class="savings-banner">
+          <div class="sb-title">💰 Price comparison — per month</div>
+          <div class="savings-row"><span>Wegovy (Novo Nordisk)</span><span style="color:rgba(255,255,255,.45);text-decoration:line-through">₹16,400</span></div>
+          <div class="savings-row"><span>Semasize (Alkem India)</span><span>₹1,800 ✓</span></div>
+          <div class="savings-row"><span>Semaglyn (Zydus India)</span><span>₹2,200 ✓</span></div>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-lg" style="background:#fff;color:var(--rose);font-weight:700" onclick="document.getElementById('medicines').scrollIntoView({behavior:'smooth'})">Shop Indian generics</button>
+          <button class="btn btn-outline-white btn-lg" onclick="document.getElementById('consult').scrollIntoView({behavior:'smooth'})">Consult a doctor</button>
+        </div>
+        <div class="hero-stats">
+          <div><div class="hs-num">₹1,290</div><div class="hs-lbl">Lowest/month (Natco)</div></div>
+          <div class="hs-div"></div>
+          <div><div class="hs-num">90%</div><div class="hs-lbl">Cheaper than Wegovy</div></div>
+          <div class="hs-div"></div>
+          <div><div class="hs-num">40+</div><div class="hs-lbl">DCGI-approved brands</div></div>
+        </div>
+      </div>
+      <div class="price-compare-card">
+        <div class="pc-title">🇮🇳 Indian generics vs branded — monthly cost</div>
+        <div class="pc-row">
+          <div class="pc-brand"><div class="pc-name">Semanat (Natco)</div><div class="pc-company">Vial · Semaglutide 0.5mg</div></div>
+          <div><div class="pc-price">₹1,290<span class="pc-price-branded">₹16,400</span></div><div class="pc-save">−92%</div></div>
+        </div>
+        <div class="pc-row">
+          <div class="pc-brand"><div class="pc-name">Semasize (Alkem)</div><div class="pc-company">Pre-filled pen · Both indications</div></div>
+          <div><div class="pc-price">₹1,800</div><div class="pc-save">−89%</div></div>
+        </div>
+        <div class="pc-row">
+          <div class="pc-brand"><div class="pc-name">Semaglyn (Zydus)</div><div class="pc-company">Reusable pen · Both indications</div></div>
+          <div><div class="pc-price">₹2,200</div><div class="pc-save">−87%</div></div>
+        </div>
+        <div class="pc-row">
+          <div class="pc-brand"><div class="pc-name">Noveltreat (Sun Pharma)</div><div class="pc-company">Pre-filled pen · Weight loss</div></div>
+          <div><div class="pc-price">₹3,600</div><div class="pc-save">−78%</div></div>
+        </div>
+        <div class="vs-divider">vs. branded</div>
+        <div class="pc-row">
+          <div class="pc-brand"><div class="pc-name">Wegovy (Novo Nordisk)</div><div class="pc-company">Branded · Imported</div></div>
+          <div><div style="font-size:16px;font-weight:800;color:#FCA5A5">₹16,400</div></div>
+        </div>
+        <div style="margin-top:10px;font-size:11px;color:rgba(255,255,255,.5);text-align:center">Same semaglutide molecule · DCGI-approved · Phase III India trials</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MEDICINES -->
+<section class="section sec-bg" id="medicines">
+  <div class="container">
+    <div class="sec-hdr">
+      <div class="sec-label">Indian GLP-1 Weight Loss Medicines</div>
+      <h2 class="sec-title">DCGI-approved Indian semaglutide — all brands</h2>
+      <p class="sec-sub">All medicines contain the same semaglutide molecule as Wegovy. Approved by DCGI after Phase III clinical trials in Indian patients.</p>
+    </div>
+    <div class="filter-tabs">
+      <div class="ftab on">All brands</div>
+      <div class="ftab">Pre-filled pen</div>
+      <div class="ftab">Reusable pen</div>
+      <div class="ftab">Vial (lowest cost)</div>
+      <div class="ftab">Branded</div>
+    </div>
+    <div class="med-grid">
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Natco Pharma</span><span class="indian-tag">🇮🇳 Indian</span>💉</div>
+        <div class="med-body">
+          <h4>Semanat</h4>
+          <div class="med-generic">Semaglutide vial · Multi-dose · Both indications</div>
+          <div class="med-format fmt-vial">🧪 Vial format</div>
+          <div class="price-wk">From ₹325/week</div>
+          <div class="price-main">₹1,290<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 92%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Alkem Labs</span><span class="indian-tag">🇮🇳 Indian</span>⚖️</div>
+        <div class="med-body">
+          <h4>Semasize / Obesema</h4>
+          <div class="med-generic">Semaglutide pen · Pre-filled disposable · Both</div>
+          <div class="med-format fmt-pen">💉 Pre-filled pen</div>
+          <div class="price-wk">₹450/week</div>
+          <div class="price-main">₹1,800<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 89%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Zydus</span><span class="indian-tag">🇮🇳 Indian</span>🔬</div>
+        <div class="med-body">
+          <h4>Semaglyn / Mashema</h4>
+          <div class="med-generic">Semaglutide · Reusable multi-dose pen · Both</div>
+          <div class="med-format fmt-pen">🔄 Reusable pen</div>
+          <div class="price-wk">₹550/week</div>
+          <div class="price-main">₹2,200<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 87%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Sun Pharma</span><span class="indian-tag">🇮🇳 Indian</span>☀️</div>
+        <div class="med-body">
+          <h4>Noveltreat</h4>
+          <div class="med-generic">Semaglutide · Pre-filled pen · Weight loss only</div>
+          <div class="med-format fmt-pen">💉 Pre-filled pen</div>
+          <div class="price-wk">₹900/week</div>
+          <div class="price-main">₹3,600<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 78%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Lupin / Zydus</span><span class="indian-tag">🇮🇳 Indian</span>💊</div>
+        <div class="med-body">
+          <h4>Semanext / Livarise</h4>
+          <div class="med-generic">Semaglutide · Co-marketed · Both indications</div>
+          <div class="med-format fmt-pen">🔄 Reusable pen</div>
+          <div class="price-wk">₹550/week</div>
+          <div class="price-main">₹2,200<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 87%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Glenmark</span><span class="indian-tag">🇮🇳 Indian</span>🧪</div>
+        <div class="med-body">
+          <h4>GLIPIQ</h4>
+          <div class="med-generic">Semaglutide vial · Multi-dose · Diabetes only</div>
+          <div class="med-format fmt-vial">🧪 Vial format</div>
+          <div class="price-wk">₹325/week</div>
+          <div class="price-main">₹1,300<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 92%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Mankind</span><span class="indian-tag">🇮🇳 Indian</span>🌟</div>
+        <div class="med-body">
+          <h4>Samakind</h4>
+          <div class="med-generic">Semaglutide · Pre-filled pen · Both indications</div>
+          <div class="med-format fmt-pen">💉 Pre-filled pen</div>
+          <div class="price-wk">₹700/week</div>
+          <div class="price-main">₹2,800<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">vs Wegovy ₹16,400 · <strong>Save 83%</strong></div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn">Upload Rx & order</button>
+        </div>
+      </div>
+      <div class="med-card">
+        <div class="med-img"><span class="med-mfr-tag">Novo Nordisk</span>⚖️</div>
+        <div class="med-body">
+          <h4>Wegovy 2.4mg</h4>
+          <div class="med-generic">Semaglutide branded · Pre-filled pen · Obesity</div>
+          <div class="med-format fmt-pen">💉 Branded pen</div>
+          <div class="price-wk">₹4,100/week</div>
+          <div class="price-main">₹16,400<span style="font-size:12px;font-weight:400;color:var(--gray-400)">/month</span></div>
+          <div class="price-compare">Same molecule as Indian generics</div>
+          <div class="rx-tag">🔒 Rx required</div>
+          <button class="add-btn" style="background:var(--gray-700)">Upload Rx & order</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SAVINGS -->
+<section class="savings-section" id="savings">
+  <div class="container">
+    <div class="sec-hdr center">
+      <div class="sec-label" style="color:#FCA5A5">The Indian generic advantage</div>
+      <h2 class="sec-title" style="color:#fff">Same molecule, fraction of the cost</h2>
+      <p class="sec-sub" style="color:rgba(255,255,255,.7);margin:0 auto">After semaglutide's Indian patent expired on March 20, 2026, 40+ DCGI-approved Indian brands launched at 80–92% lower prices.</p>
+    </div>
+    <div class="savings-grid">
+      <div class="sav-card"><div class="sav-num">90%</div><div class="sav-lbl">Cheaper than branded Wegovy</div><div class="sav-src">Natco Semanat vs Novo Nordisk Wegovy</div></div>
+      <div class="sav-card"><div class="sav-num">40+</div><div class="sav-lbl">DCGI-approved Indian brands</div><div class="sav-src">As of June 2026, post patent expiry</div></div>
+      <div class="sav-card"><div class="sav-num">₹325</div><div class="sav-lbl">Lowest weekly dose price</div><div class="sav-src">Natco Semanat / Glenmark GLIPIQ vial</div></div>
+    </div>
+    <table class="price-table">
+      <tr><th>Brand</th><th>Company</th><th>Format</th><th>Monthly cost</th><th>vs Wegovy</th><th>Status</th></tr>
+      <tr><td>Semanat</td><td>Natco Pharma</td><td>Vial</td><td class="td-green">₹1,290</td><td class="td-green">−92%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>GLIPIQ</td><td>Glenmark</td><td>Vial</td><td class="td-green">₹1,300</td><td class="td-green">−92%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>Semasize / Obesema</td><td>Alkem Labs</td><td>Pre-filled pen</td><td class="td-green">₹1,800</td><td class="td-green">−89%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>Semaglyn / Mashema</td><td>Zydus</td><td>Reusable pen</td><td class="td-green">₹2,200</td><td class="td-green">−87%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>Samakind</td><td>Mankind</td><td>Pre-filled pen</td><td class="td-green">₹2,800</td><td class="td-green">−83%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>Noveltreat</td><td>Sun Pharma</td><td>Pre-filled pen</td><td class="td-green">₹3,600</td><td class="td-green">−78%</td><td><span class="td-indian">🇮🇳 Indian</span></td></tr>
+      <tr><td>Wegovy</td><td>Novo Nordisk</td><td>Pre-filled pen</td><td class="td-red">₹16,400</td><td>—</td><td>Branded</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- UPLOAD -->
+<section class="upload-wrap" id="upload">
+  <div class="container">
+    <div class="upload-inner">
+      <div>
+        <div class="sec-label" style="color:#FFE4E8">Prescription required</div>
+        <h2 class="sec-title" style="color:#fff">Upload your weight loss prescription</h2>
+        <p class="sec-sub" style="color:rgba(255,255,255,.8)">All semaglutide weight loss medicines require a valid prescription. Upload and get verified in 30 minutes.</p>
+        <div class="upload-steps">
+          <div class="us"><div class="us-num">1</div><div class="us-c"><h4>Select your Indian generic</h4><p>Choose from Semasize, Semaglyn, Noveltreat and more</p></div></div>
+          <div class="us"><div class="us-num">2</div><div class="us-c"><h4>Upload prescription</h4><p>PDF, photo, or camera capture accepted</p></div></div>
+          <div class="us"><div class="us-num">3</div><div class="us-c"><h4>Pharmacist verifies in 30 min</h4><p>Licensed pharmacists review every weight loss Rx</p></div></div>
+          <div class="us"><div class="us-num">4</div><div class="us-c"><h4>Cold-chain delivery to your door</h4><p>Semaglutide pens refrigerated throughout delivery</p></div></div>
+        </div>
+      </div>
+      <div class="upload-box">
+        <div class="ui">📋</div>
+        <h3>Upload your prescription</h3>
+        <p>Drag & drop your weight loss prescription here.<br>PDF, JPG, PNG · Max 10MB</p>
+        <button class="upload-cta">📤 Browse files</button>
+        <div class="upload-subs">
+          <div class="upload-sub-btn">📸 Camera</div>
+          <div class="upload-sub-btn">📂 Files</div>
+          <div class="upload-sub-btn">☁️ Cloud</div>
+        </div>
+        <div class="or-sep">— No prescription? —</div>
+        <p style="font-size:13px;color:rgba(255,255,255,.85)"><a href="#consult" style="color:#fff;font-weight:700;text-decoration:underline">Consult a weight loss doctor →</a><br>Get a digital Rx for semaglutide instantly</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTORS -->
+<section class="section" id="consult">
+  <div class="container">
+    <div class="sec-hdr center">
+      <div class="sec-label">Weight loss doctors</div>
+      <h2 class="sec-title">Consult a GLP-1 weight loss specialist</h2>
+      <p class="sec-sub">All our doctors specialise in GLP-1 weight management. Get a digital prescription for Indian generic semaglutide in minutes.</p>
+    </div>
+    <div class="doc-grid">
+      <div class="doc-card">
+        <div class="doc-av">👩‍⚕️<div class="doc-dot"></div></div>
+        <div class="doc-name">Dr. Priya Mehta</div>
+        <div class="doc-spec">Obesity & Weight Loss Specialist</div>
+        <div class="doc-exp">MBBS, DNB — 11 years experience</div>
+        <div class="doc-badge">⚖️ GLP-1 Weight Loss Certified</div>
+        <div class="doc-rating"><span class="stars">★★★★★</span><span style="font-size:12px;font-weight:600;color:var(--gray-700)">4.9 (832)</span></div>
+        <div class="doc-avail">🟢 Available now</div>
+        <div class="doc-fee">₹499 / consultation</div>
+        <button class="doc-btn">Book now</button>
+      </div>
+      <div class="doc-card">
+        <div class="doc-av">👨‍⚕️<div class="doc-dot"></div></div>
+        <div class="doc-name">Dr. Rajesh Kumar</div>
+        <div class="doc-spec">Metabolic & Bariatric Medicine</div>
+        <div class="doc-exp">MBBS, MD, DM — 18 years experience</div>
+        <div class="doc-badge">⚖️ GLP-1 Weight Loss Certified</div>
+        <div class="doc-rating"><span class="stars">★★★★★</span><span style="font-size:12px;font-weight:600;color:var(--gray-700)">4.9 (1,140)</span></div>
+        <div class="doc-avail">🟢 Next: 3:00 PM</div>
+        <div class="doc-fee">₹699 / consultation</div>
+        <button class="doc-btn">Book now</button>
+      </div>
+      <div class="doc-card">
+        <div class="doc-av">👩‍⚕️<div class="doc-dot"></div></div>
+        <div class="doc-name">Dr. Ananya Singh</div>
+        <div class="doc-spec">Endocrinology & Obesity Medicine</div>
+        <div class="doc-exp">MBBS, MD — 9 years experience</div>
+        <div class="doc-badge">⚖️ GLP-1 Weight Loss Certified</div>
+        <div class="doc-rating"><span class="stars">★★★★★</span><span style="font-size:12px;font-weight:600;color:var(--gray-700)">4.8 (614)</span></div>
+        <div class="doc-avail">🟢 Available now</div>
+        <div class="doc-fee">₹399 / consultation</div>
+        <button class="doc-btn">Book now</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="section sec-bg">
+  <div class="container">
+    <div class="sec-hdr center">
+      <div class="sec-label">Why SemaSlim</div>
+      <h2 class="sec-title">India's smartest GLP-1 weight loss platform</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card a"><div class="why-ico">🇮🇳</div><h3>Indian generics, Indian prices</h3><p>We stock all DCGI-approved Indian semaglutide brands from Alkem, Zydus, Natco, Sun Pharma and more — same molecule as Wegovy, up to 92% cheaper.</p></div>
+      <div class="why-card b"><div class="why-ico">❄️</div><h3>Cold-chain guaranteed</h3><p>Semaglutide pens and vials require refrigeration. Our cold-chain logistics ensure your injection arrives at 2–8°C, every single delivery.</p></div>
+      <div class="why-card a"><div class="why-ico">📈</div><h3>Titration tracker built-in</h3><p>GLP-1 weight loss follows a strict dose escalation schedule over 16+ weeks. Our tracker manages every step from 0.25mg to your maintenance dose.</p></div>
+      <div class="why-card c"><div class="why-ico">🩺</div><h3>Weight loss specialists only</h3><p>Every doctor on SemaSlim focuses exclusively on GLP-1 weight management. Get personalised advice, digital prescriptions and ongoing monitoring.</p></div>
+      <div class="why-card b"><div class="why-ico">🔄</div><h3>Automated monthly refills</h3><p>GLP-1 therapy is long-term. Set your refill schedule and we'll auto-dispatch your next dose before you run out — at the right titration level.</p></div>
+      <div class="why-card c"><div class="why-ico">🔒</div><h3>100% prescription-verified</h3><p>Every order verified by a licensed pharmacist. All Indian generic brands on our platform have completed Phase III clinical trials in Indian patients.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section style="background:#0f0406;color:#fff;padding:68px 0">
+  <div class="container">
+    <div class="sec-hdr center" style="margin-bottom:28px">
+      <div class="sec-label" style="color:#FCA5A5">Clinical evidence</div>
+      <h2 class="sec-title" style="color:#fff">What the science shows</h2>
+    </div>
+    <div class="results-grid">
+      <div class="res-card"><div class="res-num">~21%</div><div class="res-lbl">Body weight lost — Mounjaro 15mg</div><div class="res-src">SURMOUNT-1 trial</div></div>
+      <div class="res-card"><div class="res-num">~15%</div><div class="res-lbl">Body weight lost — Wegovy 2.4mg</div><div class="res-src">STEP-1 trial</div></div>
+      <div class="res-card"><div class="res-num">68 wks</div><div class="res-lbl">Trial duration for STEP-1</div><div class="res-src">NEJM 2021</div></div>
+      <div class="res-card"><div class="res-num">26%</div><div class="res-lbl">Reduced cardiovascular events</div><div class="res-src">SELECT trial 2023</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section sec-bg2">
+  <div class="container">
+    <div class="sec-hdr center">
+      <div class="sec-label">Patient results</div>
+      <h2 class="sec-title">Real weight loss, Indian prices</h2>
+    </div>
+    <div class="test-grid">
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">Started Semasize (Alkem) at ₹1,800/month after Dr. Priya's consultation. Lost 11kg in 4 months. Was paying ₹16,400 for Wegovy before — same result for 90% less cost. Life changing!</p>
+        <div class="test-author"><div class="test-av">SR</div><div><div class="test-name">Sunita Rao</div><div class="test-meta">Bengaluru · 4 months on Semasize</div><div class="test-result">−11 kg body weight</div></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">Switched from Wegovy to Semaglyn (Zydus) on my doctor's advice. Exactly the same effect at ₹2,200 vs ₹16,400. SemaSlim's cold-chain delivery means the pen always arrives correctly refrigerated.</p>
+        <div class="test-author"><div class="test-av">AK</div><div><div class="test-name">Arjun Kapoor</div><div class="test-meta">Mumbai · Semaglyn patient</div><div class="test-result">−14 kg in 5 months</div></div></div>
+      </div>
+      <div class="test-card">
+        <div class="test-stars">★★★★★</div>
+        <p class="test-quote">As a doctor I was sceptical of Indian generics. I read the Alkem Phase III trial data and decided to try Semasize myself. 8kg down in 3 months. Molecule is identical. Quality is excellent.</p>
+        <div class="test-author"><div class="test-av">DM</div><div><div class="test-name">Dr. Meera Joshi</div><div class="test-meta">Pune · Physician & patient</div><div class="test-result">−8 kg · Semasize user</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOGS -->
+<section class="section" id="learn">
+  <div class="container">
+    <div class="sec-hdr">
+      <div class="sec-label">Weight loss knowledge hub</div>
+      <h2 class="sec-title">Learn about GLP-1 weight loss</h2>
+    </div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-thumb">🇮🇳</div>
+        <div class="blog-body">
+          <div class="blog-cat">Indian generics</div>
+          <h3>Indian semaglutide generics: are they as good as Wegovy?</h3>
+          <p>Phase III Indian trial data for Alkem, Zydus, and Natco brands compared to Novo Nordisk's branded Wegovy.</p>
+          <div class="blog-meta"><span>Dr. Priya Mehta · 7 min</span><span class="blog-more">Read →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">📈</div>
+        <div class="blog-body">
+          <div class="blog-cat">Titration guide</div>
+          <h3>Semaglutide dose titration for weight loss: your 16-week schedule</h3>
+          <p>From 0.25mg starter to 2.4mg maintenance — exactly how to escalate your dose safely with Indian generics.</p>
+          <div class="blog-meta"><span>Dr. Rajesh Kumar · 8 min</span><span class="blog-more">Read →</span></div>
+        </div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-thumb">🍽️</div>
+        <div class="blog-body">
+          <div class="blog-cat">Lifestyle</div>
+          <h3>What to eat on semaglutide: protein, portions and avoiding muscle loss</h3>
+          <p>GLP-1 reduces appetite dramatically — here's how to ensure your weight loss is fat, not muscle.</p>
+          <div class="blog-meta"><span>SemaSlim Health Team · 6 min</span><span class="blog-more">Read →</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="nl-inner">
+    <div class="sec-label" style="text-align:center">Stay updated</div>
+    <h2>GLP-1 weight loss news — weekly</h2>
+    <p>New Indian generics, price drops, clinical results and dosing guides. No spam.</p>
+    <div class="nl-form">
+      <input type="email" id="email1" placeholder="Enter your email">
+      <button onclick="sub('email1')">Subscribe</button>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>⚖️ Sema<span>Slim</span></h3>
+        <p>India's GLP-1 weight loss platform. All Indian DCGI-approved semaglutide brands. Cold-chain delivery. Licensed pharmacy.</p>
+        <div class="trust-pills">
+          <span class="trust-pill">🔒 Licensed Pharmacy</span>
+          <span class="trust-pill">❄️ Cold-Chain</span>
+          <span class="trust-pill">🇮🇳 Indian Generics</span>
+          <span class="trust-pill">DCGI Approved</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Weight Loss Medicines</h4>
+        <ul>
+          <li><a href="#">Semasize (Alkem)</a></li>
+          <li><a href="#">Semaglyn (Zydus)</a></li>
+          <li><a href="#">Semanat (Natco)</a></li>
+          <li><a href="#">Noveltreat (Sun Pharma)</a></li>
+          <li><a href="#">Samakind (Mankind)</a></li>
+          <li><a href="#">All Indian brands</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Consult & Care</h4>
+        <ul>
+          <li><a href="#">Weight loss doctors</a></li>
+          <li><a href="#">Upload prescription</a></li>
+          <li><a href="#">Titration tracker</a></li>
+          <li><a href="#">Monthly plans</a></li>
+          <li><a href="#">Price comparison</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About SemaSlim</a></li>
+          <li><a href="#">Privacy policy</a></li>
+          <li><a href="#">Terms of service</a></li>
+          <li><a href="#">Refund policy</a></li>
+          <li><a href="#">Contact support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-legal">© 2026 SemaSlim Health Technologies Pvt. Ltd. · Licensed under the Drugs & Cosmetics Act, India · All semaglutide brands are Schedule H prescription medicines.</p>
+      <div class="pay-row"><span class="pay-tag">UPI</span><span class="pay-tag">Visa</span><span class="pay-tag">Mastercard</span><span class="pay-tag">Wallets</span><span class="pay-tag">COD</span></div>
+    </div>
+  </div>
+</footer>
+
+<button class="chat-fab" onclick="toggleChat()">💬</button>
+<div class="chat-win" id="cw">
+  <div class="chat-hdr">
+    <div class="chat-hdr-info"><div class="chat-hdr-av">🤖</div><div><h4>SemaSlim AI</h4><p>Weight loss medicine guide</p></div></div>
+    <button class="chat-x" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-msgs" id="cm">
+    <div class="cmsg bot">Hi! Ask me about Indian semaglutide brands, prices, weight loss doses, or how to get a prescription. What do you need?</div>
+    <div class="cmsg bot">⚠️ I provide general information only. Always consult a licensed doctor before starting semaglutide therapy.</div>
+  </div>
+  <div class="chat-disc">SemaSlim AI does not replace medical advice.</div>
+  <div class="chat-inp"><input type="text" id="ci" placeholder="Ask about weight loss medicines…" onkeydown="if(event.key==='Enter')send()"><button onclick="send()">Send</button></div>
+</div>
+
+<script>
+var R={
+  semasize:"Semasize by Alkem Laboratories is the most popular Indian generic semaglutide for weight loss. It's available in a pre-filled disposable pen at ₹1,800/month (₹450/week). DCGI-approved for both Type 2 diabetes and chronic weight management. Same semaglutide molecule as Wegovy — 89% cheaper.",
+  semaglyn:"Semaglyn by Zydus Lifesciences uses a reusable multi-dose pen format at ~₹2,200/month. It was one of the first Day-1 generic launches on March 21, 2026. DCGI-approved for both diabetes and obesity. The reusable pen format offers better long-term value for ongoing therapy.",
+  semanat:"Semanat by Natco Pharma is the cheapest semaglutide option — a vial format from ₹1,290/month (₹325/week). Requires syringe administration, so best for patients comfortable with injections. DCGI-approved. 92% cheaper than branded Wegovy.",
+  price:"Indian generic semaglutide prices after the March 2026 patent expiry: Natco Semanat vial ₹1,290/month, Alkem Semasize pen ₹1,800/month, Zydus Semaglyn pen ₹2,200/month, Sun Pharma Noveltreat ₹3,600/month. All vs Wegovy at ₹16,400/month. Same molecule, DCGI-approved.",
+  dose:"For weight loss, semaglutide starts at 0.25mg weekly for 4 weeks, then 0.5mg for 4 weeks, then 1mg, 1.7mg, and finally 2.4mg maintenance (Wegovy-equivalent dose). Indian generics follow the same titration. Do NOT jump to a high dose — nausea is much worse if you skip steps.",
+  safe:"Yes, Indian generic semaglutide is safe when from a reputable DCGI-approved manufacturer. All brands on SemaSlim (Alkem, Zydus, Natco, Sun Pharma) completed Phase III clinical trials in Indian patients — a stricter standard than the US FDA's abbreviated pathway. The molecule is identical to Wegovy.",
+  default:"Great question! For personalised guidance on Indian semaglutide for weight loss, consult one of our specialists from ₹399 — they'll recommend the right brand and dosage for your BMI and health history."
+};
+function getR(m){var l=m.toLowerCase();if(l.includes('semasize')||l.includes('alkem'))return R.semasize;if(l.includes('semaglyn')||l.includes('zydus'))return R.semaglyn;if(l.includes('semanat')||l.includes('natco')||l.includes('cheap'))return R.semanat;if(l.includes('price')||l.includes('cost')||l.includes('₹')||l.includes('rupee'))return R.price;if(l.includes('dose')||l.includes('titrat')||l.includes('how much')||l.includes('mg'))return R.dose;if(l.includes('safe')||l.includes('dcgi')||l.includes('generic')||l.includes('quality'))return R.safe;return R.default;}
+function toggleChat(){var w=document.getElementById('cw');w.classList.toggle('open');}
+function send(){var i=document.getElementById('ci'),m=i.value.trim();if(!m)return;var ms=document.getElementById('cm');var u=document.createElement('div');u.className='cmsg user';u.textContent=m;ms.appendChild(u);i.value='';ms.scrollTop=ms.scrollHeight;setTimeout(function(){var b=document.createElement('div');b.className='cmsg bot';b.textContent=getR(m);ms.appendChild(b);ms.scrollTop=ms.scrollHeight;},600);}
+function sub(id){var v=document.getElementById(id).value.trim();if(!v||!v.includes('@')){alert('Enter valid email');return;}alert('Subscribed at '+v);document.getElementById(id).value='';}
+document.querySelectorAll('a[href^="#"]').forEach(function(a){a.addEventListener('click',function(e){var id=this.getAttribute('href');if(id.length>1){e.preventDefault();var el=document.querySelector(id);if(el)el.scrollIntoView({behavior:'smooth'})}});});
+</script>
+</body>
+</html>
